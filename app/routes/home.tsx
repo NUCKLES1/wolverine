@@ -1,6 +1,5 @@
 import type { Route } from "./+types/home";
-import { HeroSection } from "../sections/hero/HeroSection";
-import { Explore } from "../sections/explore/Explore";
+import Homepage from "~/homepage/page";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -12,8 +11,7 @@ export function meta({}: Route.MetaArgs) {
 export default function Home() {
   return (
     <>
-      <HeroSection />
-      <Explore />
+     <Homepage />
     </>
   );
 }

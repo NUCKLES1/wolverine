@@ -13,7 +13,6 @@ export function HeroSection() {
             className="w-full"
           />
         </div>
-
       </main>
     </div>
   );
