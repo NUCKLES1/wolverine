@@ -1,6 +1,7 @@
 import type { Route } from "./+types/home";
 import { HeroSection } from "../sections/hero/HeroSection";
 import { Explore } from "../sections/explore/Explore";
+import {SupportChat} from "../components/SupportChat";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -14,6 +15,7 @@ export default function Home() {
     <>
       <HeroSection />
       <Explore />
+      <SupportChat /> {/* Added SupportChat component here */}
     </>
   );
 }

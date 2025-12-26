@@ -1,0 +1,261 @@
+/* CHAT CONTAINER */
+.support-chat {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  width: 360px;
+  max-height: 520px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.2);
+  overflow: hidden;
+  font-family: "Segoe UI", sans-serif;
+  z-index: 9999;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* FLOAT BUTTON */
+.chat-fab {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.whatsapp-icon {
+  color: #25d366;
+  transition: color 0.25s ease;
+}
+
+.chat-fab:hover {
+  background: #25d366;
+  transform: scale(1.06);
+}
+
+.chat-fab:hover .whatsapp-icon {
+  color: #ffffff;
+}
+
+/* HEADER */
+.support-header {
+  background: linear-gradient(135deg, #1f6f43, #25d366);
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+
+.header-left {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  background: #ffffff;
+  color: #1f6f43;
+  border-radius: 50%;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  display: block;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}
+
+.subheading {
+  font-size: 18px;
+}
+
+.support-header small {
+  font-size: 11px;
+  opacity: 0.9;
+}
+
+.close-btn {
+  font-size: 20px;
+  align-self: flex-start;
+  margin-top:-8px;
+}
+
+/* BODY */
+.support-body {
+  flex: 1;
+  padding: 14px;
+  background: #efeae2;
+  background-image: url("../assets/whatsapp.png.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: repeat;
+  overflow-y: auto;
+}
+
+/* MESSAGE BUBBLES */
+.message {
+  max-width: 80%;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 16px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.message.support {
+  position: relative;
+  background: #ffffff;
+  color: #000;
+  padding: 10px 12px;
+  border-radius: 6px;
+  max-width: 75%;
+}
+
+.support-label {
+  font-size: 11px;
+  color: rgba(0,0,0,0.5);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.message.support::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: -6px;
+  border-width: 6px 6px 6px 0;
+  border-style: solid;
+  border-color: transparent #ffffff transparent transparent;
+}
+
+.message.user {
+  background: #dcf8cb;
+  color: #000;
+  align-self: flex-end;
+  margin-left: auto;
+  border-top-right-radius: 14px 14px 14px 14px;
+}
+
+/* FOOTER */
+.support-footer {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #f0f0f0;
+}
+
+.support-footer input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: none;
+  background: #ffffff;
+  font-size: 14px;
+}
+
+.support-footer input:focus {
+  border-color: #25d366;
+}
+
+.send-btn {
+  background: #25d366; /* lighter WhatsApp green */
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  width: 60%;
+  height: 37px;
+  margin-left: 22%;
+  transition: background 0.2s ease;
+}
+
+.send-btn:hover {
+  background: #25D366;
+}
+
+.send-btn:active {
+  transform:scale(0.96);
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .support-chat {
+    right: 10px;
+    width: calc(100% - 20px);
+  }
+}
+/* message-divider */
+.message-divider {
+  border: none;
+  border-top: 1px solid rgba(0,0,0,0.08);
+  margin: 6px;
+}
+.message-time {
+  font-size: 10px;
+  color: rgba(0,0,0,0.4);
+  text-align: right;
+  margin-top: 6px;
+}
+.intro-message {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 20px 12px 16px;
+  margin-bottom: 14px ;
+  font-size: 13px;
+  font-family:  -apple-system,BlinkMacSystemFont, "segoe UI" ,Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.intro-message p {
+  margin: 0;
+}
+
+.intro-time {
+  font-size: 10px;
+  font-family: -apple-system,BlinkMacSystemFont, "segoe UI" ,Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #999;
+  text-align: right;
+  margin-top: 6px;
+}
+
+.intro-message hr {
+  border: none;
+  border-top: 1px solid #e6e6e6;
+  margin-top: 10px 0 6px;
+}
+
+.avatar svg {
+  color: #1f6f43;
+}
